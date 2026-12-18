@@ -6,3 +6,5 @@ defaults write com.apple.WindowManager AnimationSpeed -float 5
 copy raycast config from gdrive/formac/mac/rayconfig
 https://github.com/tobi/disktree
 set -gx EDITOR vim
+
+run this script to fix screen burning in low light: https://gist.github.com/FelikZ/e287c60e0407f9eeb5434471ad050ff9?permalink_comment_id=5896742 - more info here: https://gist.github.com/GetVladimir/c89a26df1806001543bef4c8d90cc2f8
