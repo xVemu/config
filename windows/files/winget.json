@@ -5,9 +5,6 @@
     {
       "Packages": [
         {
-          "PackageIdentifier": "7zip.7zip"
-        },
-        {
           "PackageIdentifier": "Brave.Brave"
         },
         {
@@ -109,6 +106,9 @@
       "Packages": [
         {
           "PackageIdentifier": "9N0866FS04W8"
+        },
+        {
+          "PackageIdentifier": "9N8G7TSCL18R"
         }
       ],
       "SourceDetails": {
